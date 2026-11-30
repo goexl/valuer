@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/drone/envsubst v1.0.3
-	github.com/expr-lang/expr v1.17.8
+	github.com/expr-lang/expr v1.18.1
 	github.com/goexl/env v0.0.2
 	github.com/goexl/exception v0.0.4
 	github.com/goexl/gox v1.9.3
